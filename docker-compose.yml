@@ -1,0 +1,15 @@
+# Levanta Redis Stack (incluye RediSearch, que el checkpointer necesita).
+# Uso:  docker compose up -d
+# Deja Redis escuchando en localhost:6379, igual que REDIS_URL del .env.
+services:
+  redis:
+    image: redis/redis-stack-server:latest
+    container_name: redis-stack
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
+    volumes:
+      - redis-data:/data
+
+volumes:
+  redis-data:

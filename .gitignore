@@ -1,0 +1,16 @@
+# Variables de entorno con claves reales (NUNCA subir)
+.env
+
+# Entorno virtual
+venv/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Base de datos local de checkpoints (si SQLite dejara alguna)
+*.db
+*.sqlite
+
+# Archivos del sistema
+.DS_Store
